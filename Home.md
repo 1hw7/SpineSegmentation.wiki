@@ -1,0 +1,10 @@
+Welcome to the SpineSegmentation wiki!
+
+Some helpful links:
+
+* Slicer programming tutorial: https://www.slicer.org/wiki/Documentation/4.6/Training#Slicer4_Programming_Tutorial
+* Input data from OneDrive link: https://1drv.ms/f/s!AhiABcbe1DBygctwlJ-jZco3vlrOEQ
+* ITK: https://itk.org/
+* SimpleITK: http://www.simpleitk.org/
+* SimpleFilters: https://www.slicer.org/wiki/Documentation/Nightly/Modules/SimpleFilters
+* Slicer script repository for how to use SimpleITK from your Python module: https://www.slicer.org/wiki/Documentation/Nightly/ScriptRepository#Running_an_ITK_filter_in_Python_using_SimpleITK
